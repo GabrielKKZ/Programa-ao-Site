@@ -1,0 +1,17 @@
+body{
+  background-color: black;
+}
+
+h1{
+  color: white;
+}
+
+p{
+  color: yellow;
+}
+
+button{
+  background-color: white;
+  border-radius: 8px;
+  padding: 10px;
+}
